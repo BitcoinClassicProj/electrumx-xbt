@@ -4137,7 +4137,7 @@ class FerriteTestnet(Ferrite):
 # Source: https://github.com/bitcoinclassicxbt/classic2
 class BitcoinClassic(BitcoinMixin, Coin):
     NAME = "Bitcoin Classic"
-    SHORTNAME = "BCC"
+    SHORTNAME = "XBT"
     NET = "mainnet"
     XPUB_VERBYTES = bytes.fromhex("0488b21e")
     XPRV_VERBYTES = bytes.fromhex("0488ade4")

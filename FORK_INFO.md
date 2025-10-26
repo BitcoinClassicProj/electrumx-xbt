@@ -39,7 +39,7 @@ This is a fork of [ElectrumX](https://github.com/spesmilo/electrumx) configured 
 ### Network Configuration
 ```python
 NAME = "Bitcoin Classic"
-SHORTNAME = "BCC"
+SHORTNAME = "XBT"
 GENESIS_HASH = '000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f'
 P2PKH_VERBYTE = 0x00 (standard Bitcoin)
 P2SH_VERBYTES = (0x05,) (standard Bitcoin)
