@@ -716,7 +716,7 @@ class Verge(Coin):
     P2PKH_VERBYTE = bytes.fromhex("30")
     P2SH_VERBYTES = [bytes.fromhex("33")]
     WIF_BYTE = bytes.fromhex("9E")
-    GENESIS_HASH = ('00000fc63692467faeb20cdb3b53200d'
+    GENESIS_HASH = ('0000fc63692467faeb20cdb3b53200d'
                     'c601d75bdfa1001463304cc790d77278')
     RPC_PORT = 20102
     TX_COUNT = 500000
@@ -4132,3 +4132,27 @@ class FerriteTestnet(Ferrite):
         'enode2.ferritecoin.org s t',
         'enode3.ferritecoin.org s t',
     ]
+
+
+# Source: https://github.com/bitcoinclassicxbt/classic2
+class BitcoinClassic(BitcoinMixin, Coin):
+    NAME = "Bitcoin Classic"
+    SHORTNAME = "BCC"
+    NET = "mainnet"
+    XPUB_VERBYTES = bytes.fromhex("0488b21e")
+    XPRV_VERBYTES = bytes.fromhex("0488ade4")
+    P2PKH_VERBYTE = bytes.fromhex("00")
+    P2SH_VERBYTES = (bytes.fromhex("05"),)
+    WIF_BYTE = bytes.fromhex("80")
+    GENESIS_HASH = ('000000000019d6689c085ae165831e93'
+                    '4ff763ae46a2a6c172b3f1b60a8ce26f')
+    DESERIALIZER = lib_tx.DeserializerSegWit
+    PEERS = [
+        'xbt-seed.s3na.xyz s t',
+    ]
+    TX_COUNT = 2600000
+    TX_COUNT_HEIGHT = 800000
+    TX_PER_BLOCK = 1500
+    RPC_PORT = 8333
+    REORG_LIMIT = 200
+    MEMPOOL_HISTOGRAM_REFRESH_SECS = 120

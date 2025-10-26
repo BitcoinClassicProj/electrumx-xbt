@@ -3,12 +3,13 @@ requires = ["setuptools >= 61.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "e-x"
+name = "electrumx-bitcoinclassic"
 authors = [
     { name = "The Electrum developers" },
+    { name = "Bitcoin Classic Community Contributors" },
 ]
-description = "Server implementation for the Electrum protocol"
-keywords = ["asyncio", "bitcoin", "electrum", "electrum-server"]
+description = "ElectrumX server for Bitcoin Classic"
+keywords = ["asyncio", "bitcoin", "electrum", "electrum-server", "bitcoin-classic"]
 readme = "README.md"
 license = {'file'="LICENSE"}
 requires-python = ">=3.10"
@@ -31,8 +32,10 @@ classifiers = [
 dynamic = ['version']
 
 [project.urls]
-Homepage = "https://github.com/spesmilo/electrumx"
-Repository = "https://github.com/spesmilo/electrumx"
+Homepage = "https://github.com/yourusername/electrumx-bitcoinclassic"
+Repository = "https://github.com/yourusername/electrumx-bitcoinclassic"
+BitcoinClassic = "https://www.classicxbt.com"
+OriginalElectrumX = "https://github.com/spesmilo/electrumx"
 
 [project.scripts]
 electrumx_server = "electrumx.cli.electrumx_server:main"
