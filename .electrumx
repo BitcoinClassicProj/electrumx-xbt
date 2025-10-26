@@ -1,0 +1,119 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# ElectrumX Bitcoin Classic Configuration
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ───────────────────────────────────────────────────────────────────────────────
+# BASIC CONFIGURATION
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Network and coin settings
+COIN = BitcoinClassic
+NET = mainnet
+
+# ───────────────────────────────────────────────────────────────────────────────
+# DATABASE CONFIGURATION
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Database engine (leveldb or rocksdb)
+DB_ENGINE = leveldb
+
+# Database directory - must exist and be writable
+DB_DIRECTORY = /var/lib/electrumx
+
+# ───────────────────────────────────────────────────────────────────────────────
+# BITCOIN CLASSIC NODE CONNECTION
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Bitcoin Classic RPC daemon connection
+# Format: http(s)://user:password@host:port
+DAEMON_URL = http://bitcoinrpc:glova48$@127.0.0.1:8332
+
+# ───────────────────────────────────────────────────────────────────────────────
+# SERVER BINDING & PORTS
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Services configuration (protocol://host:port)
+# tcp:// for unencrypted connections
+# ssl:// for TLS/SSL encrypted connections
+# ws:// for WebSocket
+# wss:// for WebSocket over SSL
+SERVICES = tcp://0.0.0.0:50001,ssl://0.0.0.0:50002
+
+# ───────────────────────────────────────────────────────────────────────────────
+# SSL/TLS CONFIGURATION
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Path to SSL certificate file
+SSL_CERTFILE = /root/.electrumx_cert.pem
+
+# Path to SSL private key file
+SSL_KEYFILE = /root/.electrumx_key.pem
+
+# ───────────────────────────────────────────────────────────────────────────────
+# PERFORMANCE TUNING
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Cache size in MB - adjust based on available RAM
+# 8GB RAM  → CACHE_MB = 1200
+# 16GB RAM → CACHE_MB = 2400
+# 32GB RAM → CACHE_MB = 4800
+CACHE_MB = 600
+
+# Number of worker processes (default: auto-detect)
+# WORKERS = 4
+
+# ───────────────────────────────────────────────────────────────────────────────
+# BLOCKCHAIN SETTINGS
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Maximum reorganization depth (Bitcoin Classic: 200)
+REORG_LIMIT = 200
+
+# ───────────────────────────────────────────────────────────────────────────────
+# PEER DISCOVERY & NETWORKING
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Enable peer discovery
+PEER_DISCOVERY = on
+
+# List of initial peers (empty to use built-in seeds)
+PEERS = []
+
+# ───────────────────────────────────────────────────────────────────────────────
+# LOGGING
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+LOGLEVEL = INFO
+
+# ───────────────────────────────────────────────────────────────────────────────
+# RATE LIMITING & RESOURCE MANAGEMENT
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Cost-based resource limits (0 = unlimited)
+COST_SOFT_LIMIT = 0
+COST_HARD_LIMIT = 0
+
+# Maximum size of outgoing message (bytes)
+MAX_SEND = 8_100_000
+
+# Maximum size of incoming message (bytes)
+MAX_RECV = 1_000_000
+
+# ───────────────────────────────────────────────────────────────────────────────
+# SECURITY & ACCESS CONTROL
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Allow running as root (not recommended for production)
+ALLOW_ROOT = true
+
+# ───────────────────────────────────────────────────────────────────────────────
+# MAINTENANCE & COMPACTION
+# ───────────────────────────────────────────────────────────────────────────────
+
+# Compaction level (0-15, higher = more aggressive)
+COMPACTION_LEVEL = 0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# END OF CONFIGURATION
+# ═══════════════════════════════════════════════════════════════════════════════
